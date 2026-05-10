@@ -1,0 +1,128 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# PyCharm
+*.iml
+
+# Logs
+*.log
+logs/
+
+# SQLite database
+*.sqlite3
+db.sqlite3
+
+# Flask
+instance/
+.webassets-cache
+
+# Django
+*.pot
+*.pyc
+local_settings.py
+media/
+
+# FastAPI / Uvicorn
+*.pid
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Ruff
+.ruff_cache/
+
+# Pyre
+.pyre/
+
+# Coverage reports
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+
+# Type checker
+.pytype/
+
+# Temporary files
+tmp/
+temp/
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Secrets
+secrets.json
+*.pem
+*.key
+
+# Machine Learning / Data Science
+*.h5
+*.pkl
+*.joblib
+*.onnx
+*.csv
+*.xlsx
+data/
+models/
+checkpoints/
+
+# Node modules (if using React frontend with Python backend)
+node_modules/
+
+# Static build files
+frontend/dist/

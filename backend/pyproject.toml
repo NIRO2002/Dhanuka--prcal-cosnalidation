@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "fleetopt-backend"
+version = "0.1.0"
+description = "FleetOpt delivery optimization backend"
+authors = ["FleetOpt Team <team@fleetopt.local>"]
+packages = [{include = "app"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.110"
+uvicorn = {extras = ["standard"], version = "^0.29"}
+sqlalchemy = {extras = ["asyncio"], version = "^2.0"}
+asyncpg = "^0.29"
+psycopg2-binary = "^2.9"
+alembic = "^1.13"
+pydantic = {extras = ["email"], version = "^2.6"}
+pydantic-settings = "^2.2"
+httpx = "^0.27"
+scikit-learn = "^1.4"
+numpy = ">=1.26"
+python-dotenv = "^1.0"
+python-multipart = "^0.0.9"
+websockets = "^12.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
